@@ -66,7 +66,7 @@ Enabled **Create Users**, **Update User Attributes**, and **Deactivate Users**.
 
 ### 6. Create test users and a test group
 
-Created test users and a group named `IAM-Project-Users` in Okta.
+Created test users and a test group in Okta.
 
 <img width="800" alt="Okta test users" src="https://github.com/user-attachments/assets/cc3cb041-c93a-40f0-ae7d-69c6591636b2" />
 <img width="800" alt="Okta test group" src="https://github.com/user-attachments/assets/238527d5-0544-4968-9fdc-aeb7a20f307d" />
